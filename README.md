@@ -33,11 +33,9 @@ I love transforming ideas into real-world digital solutions that deliver seamles
 ## 📌 Featured Projects  
 Here are some projects I’ve worked on (more in my repositories 👇):  
 
-- 🎓 **Training Management System** – Corporate & educational training platform  
-- 📦 **Logitrack** – Logistic web app with real-time shipment tracking  
+- 🎓 **Vehicle Live Tracking System (VLTS)** – Track Vehicle Live Location  
+- 📦 **Ticketing System** – Common Ticketing System for all projects in a organizaiton  
 - 💻 **Flair Technologies** – Online IT courses platform  
-- 🧘 **Relaxing Touch Massage** – Online booking website  
-
 ---
 
 ## 📊 GitHub Stats  
